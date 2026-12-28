@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # main
+        uses: Homebrew/actions/setup-homebrew@90345081ed2e15d9782d3fb39f7d70ed114791ef # main
 
       - name: Cache Homebrew Bundler RubyGems
         id: cache
