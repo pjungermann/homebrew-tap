@@ -9,10 +9,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/setup-homebrew@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
 
       - name: Set up git
-        uses: Homebrew/actions/git-user-config@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/git-user-config@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
 
       - name: Pull bottles
         env:
@@ -23,7 +23,7 @@ jobs:
         run: brew pr-pull --debug --tap="$GITHUB_REPOSITORY" "$PULL_REQUEST"
 
       - name: Push commits
-        uses: Homebrew/actions/git-try-push@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/git-try-push@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
         with:
           token: ${{ github.token }}
           branch: main
